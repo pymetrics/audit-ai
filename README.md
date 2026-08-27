@@ -78,6 +78,10 @@ that this library implements.
 - 4/5th, fisher, z-test, bayes factor, chi squared
 - group proportions at different thresholds
 
+For a detailed walkthrough of each statistical test above — what it
+computes, which function implements it, and when it's the right choice —
+see [`docs/statistical_tests.md`](docs/statistical_tests.md).
+
 # Installation
 
 The source code is currently hosted on GitHub: https://github.com/pymetrics/audit-ai
